@@ -1,0 +1,20 @@
+{
+  "name":"Campus Collectible #1 - The Learning Journey",
+  "description": "A digital collectible celebrating the learning journey, creativity and determination of students at WeThinkCode. It represents the experience of building skills and creating solutions through technology.",
+  "image": "https://raw.githubusercontent.com/Mbuyiselo1426/campus-collectible-assets/main/campus-collectible-1.png",
+  "attributes": [
+    { "trait_type": "Collection", 
+       "value": "Campus Collectible"
+    },
+    
+    {
+      "trait_type": "Theme",
+      "value": "Student Journey"
+    },
+     {
+      "trait_type": "Institution",
+      "value": "WeThinkCode"
+    }
+
+  ]
+}
